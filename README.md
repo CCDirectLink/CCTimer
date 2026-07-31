@@ -2,12 +2,36 @@
 
 A timer for CrossCode! It can also be used as an AutoSplitter for LiveSplit.
 
-## Installation
+# Installation
 
 1. Install [CCLoader](https://github.com/CCDirectLink/CCLoader).
-2. Download and extract [CCTimer](https://github.com/CCDirectLink/CCTimer/archive/master.zip).
-3. Put the timer directory in the `assets/mods` directory.
-4. To connect LiveSplit to CCTimer to LiveSplit add an AutoSplitter to your layout and set the script path to `<CrossCode Root Directory>/assets/mods/timer/CrossCode.asl`.
+2. Download CCTimer through the mod manager.
+
+# Livesplit
+
+Livesplit is only available on Windows.  
+To connect LiveSplit to CCTimer to LiveSplit add an AutoSplitter to your layout and set the script path to `<CrossCode Root Directory>/assets/mods/timer/CrossCode.asl`.
+
+# Livesplit One
+
+Livesplit One is a web version of Livesplit and works on any platform.  
+
+## Setup
+1. Download [CCSpeedrunResources](https://github.com/CCDirectLink/CCSpeedrunResources), place it somewhere and unzip it
+2. Copy all the contents of `CCSpeedrunResources/CATEGORY-OF-CHOISE/CCTimer Autosplitters` into `CrossCode/assets/mods/timer/`
+4. Go to the [one.livesplit.org](https://one.livesplit.org) website
+5. `Splits` -> `Import` -> `CCSpeedrunResources/CATEGORY-OF-CHOISE/Livesplit Blank Splits/CrossCode - CATEGORY`
+6. Click the folder icon on the split after importing
+7. `Back`
+
+## Things to do every time
+1. Launch the game
+2. Go to the [one.livesplit.org](https://one.livesplit.org) website
+3. `Connect to Server` -> paste `ws://localhost:5000`
+4. A message saying `Connected to server` should pop up in the bottom left corner
+5. The timer should start when you click `New Game` in CrossCode
+
+# Creating splits
 
 ## Configuration
 
