@@ -44,17 +44,17 @@ export class LiveSplitOneServer {
         });
     }
 
-    _sendCommand(name) {
+    _sendCommand(command) {
         if (this.wsList) {
             for (const ws of Array.from(this.wsList)) {
-                ws.send(name);
+                ws.send(JSON.stringify(command));
             }
         }
     }
 
     sendStart() {
-        this._sendCommand('reset');
-        this._sendCommand('start')
+        this._sendCommand({ command: 'reset' });
+        this._sendCommand({ command: 'start' })
 
 		Utils.log('Sent start');
     }
@@ -65,11 +65,11 @@ export class LiveSplitOneServer {
 	 */
     sendIgt(value) {
         console.log('sendIgt:', value)
-        this._sendCommand(`setgametime ${value}`)
+        this._sendCommand({ command: 'setGameTime', time: value.toString() })
     }
 
     sendSplit() {
-        this._sendCommand('split')
+        this._sendCommand({ command: 'split' })
         
 		Utils.log('Sent split');
     }
@@ -80,9 +80,9 @@ export class LiveSplitOneServer {
 	 */
     sendPaused(paused) {
         if (paused) {
-            this._sendCommand('pausegametime')
+            this._sendCommand({ command: 'pauseGameTime' })
         } else {
-            this._sendCommand('resumegametime')
+            this._sendCommand({ command: 'resumeGameTime' })
         }
     }
 }
