@@ -12,7 +12,9 @@
 		"ccloader": "^2.19.0"
 	},
 	"devDependencies": {
-		"esbuild": "^0.19.1",
+		"esbuild": "^0.19.1"
+	},
+	"dependencies": {
 		"ws": "^8.13.0"
 	}
 }
